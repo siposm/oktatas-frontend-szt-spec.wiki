@@ -1,6 +1,6 @@
-# GYAKORLÓ HÁZI FELADAT – HTML alapok
+## GYAKORLÓ HÁZI FELADAT – HTML alapok
 
-## 🔖 A feladat célja
+### 🔖 A feladat célja
 
 Készítsen egy **több aloldalból álló, statikus weboldalt** egy tetszőlegesen választott témában, kizárólag HTML használatával.
 
@@ -8,7 +8,7 @@ A feladat célja, hogy gyakorlatot szerezzen a HTML-dokumentumok létrehozásáb
 
 **Fontos:** A feladat során kizárólag HTML-ismereteket alkalmazzon! CSS, JavaScript vagy egyéb technológia használata nem szükséges.
 
-## 📌 1. Projekt létrehozása
+### 📌 1. Projekt létrehozása
 
 - Hozzon létre egy új mappát a projekt számára, majd nyissa meg a Visual Studio Code szerkesztőben.
 - Hozzon létre egy `index.html` nevű fájlt, amely a weboldal főoldala lesz.
@@ -16,7 +16,7 @@ A feladat célja, hogy gyakorlatot szerezzen a HTML-dokumentumok létrehozásáb
 - Állítsa be a dokumentum nyelvét, karakterkódolását és az oldal címét.
 - Használja a VS Code beépített Emmet funkcióit a HTML-kód gyorsabb elkészítéséhez.
 
-## 📌 2. Főoldal elkészítése
+### 📌 2. Főoldal elkészítése
 
 Készítse el a weboldal főoldalát, amely bemutatja a választott témát, és navigációs lehetőséget biztosít a további aloldalakhoz.
 
@@ -31,11 +31,11 @@ A főoldal tartalmazza az alábbi elemeket:
 
 Törekedjen a szemantikailag megfelelő HTML-elemek használatára (`header`, `nav`, `main`, `section`, `article`, `footer`).
 
-## 📌 3. Aloldalak létrehozása
+### 📌 3. Aloldalak létrehozása
 
 Hozzon létre **legalább három további HTML-oldalt**, amelyek tartalma kapcsolódik a főoldalon bemutatott témához.
 
-### 3.1. Navigáció és hivatkozások
+#### 3.1. Navigáció és hivatkozások
 
 - Kösse össze a létrehozott HTML-oldalakat az `a` elem segítségével.
 - Minden aloldalról biztosítsa a visszanavigálás lehetőségét a főoldalra.
@@ -43,7 +43,7 @@ Hozzon létre **legalább három további HTML-oldalt**, amelyek tartalma kapcso
 - Próbálja ki a hivatkozások `target` és `title` attribútumait.
 - Hozzon létre egy oldalon belüli hivatkozást, amely az adott dokumentum egy meghatározott szakaszára ugrik.
 
-### 3.2. Képek megjelenítése
+#### 3.2. Képek megjelenítése
 
 - Hozzon létre egy `assets` nevű mappát a projektben.
 - Töltsön le legalább két, a választott témához kapcsolódó képet, és helyezze el ebben a mappában.
@@ -51,14 +51,14 @@ Hozzon létre **legalább három további HTML-oldalt**, amelyek tartalma kapcso
 - Használja megfelelően a `src`, `alt`, `width` és `height` attribútumokat.
 - Próbálja ki a relatív elérési utak használatát.
 
-### 3.3. Videó beágyazása
+#### 3.3. Videó beágyazása
 
 - Keressen a választott témához kapcsolódó YouTube-videót.
 - Ágyazza be a videót valamelyik aloldalba az `iframe` HTML-elem segítségével.
 - Adjon meg megfelelő címet (`title` attribútum) a beágyazott tartalomnak.
 - Próbálja ki a beágyazás méretének módosítását a HTML-attribútumok segítségével.
 
-## 📌 4. Kapcsolatfelvételi űrlap
+### 📌 4. Kapcsolatfelvételi űrlap
 
 Készítsen egy `contact.html` nevű aloldalt, amely egy kapcsolatfelvételi űrlapot tartalmaz.
 
@@ -83,7 +83,7 @@ Az űrlap elkészítése során:
 
 **Megjegyzés:** Az űrlap tényleges adatfeldolgozását vagy elküldését nem szükséges megvalósítani. A feladat kizárólag a HTML-űrlap elkészítésére és működésének megismerésére irányul.
 
-## 📌 5. További HTML-elemek kipróbálása
+### 📌 5. További HTML-elemek kipróbálása
 
 A korábbi feladatok teljesítése után egészítse ki a weboldalt további HTML-elemekkel.
 
@@ -97,7 +97,7 @@ Néhány javaslat:
 - Dátumok és időpontok szemantikus megadása (`time`).
 - Letölthető fájlra mutató hivatkozás létrehozása a `download` attribútummal.
 
-## 📌 6. Ellenőrzés és tesztelés
+### 📌 6. Ellenőrzés és tesztelés
 
 A feladat elkészítése után ellenőrizze a weboldal működését.
 
@@ -108,7 +108,7 @@ A feladat elkészítése után ellenőrizze a weboldal működését.
 - Ellenőrizze, hogy a HTML-elemek megfelelően vannak-e egymásba ágyazva és lezárva.
 - Vizsgálja meg az elkészült dokumentumokat a [W3C HTML Validator](https://validator.w3.org/) segítségével, és javítsa a feltárt hibákat.
 
-## 📌 7. Szorgalmi feladatok
+### 📌 7. Szorgalmi feladatok
 
 Amennyiben a kötelező feladatokkal elkészült, az alábbi lehetőségeket is kipróbálhatja:
 
@@ -118,7 +118,7 @@ Amennyiben a kötelező feladatokkal elkészült, az alábbi lehetőségeket is 
 - Használjon további űrlapmezőtípusokat (`date`, `number`, `range`, `color`, `file`).
 - Hozzon létre egy oldalt, amely különböző HTML-elemek működését mutatja be példákon keresztül.
 
-## 🎯 Elvárt eredmény
+### 🎯 Elvárt eredmény
 
 A feladat végére rendelkezzen egy **legalább négy HTML-fájlból álló, egymással összekapcsolt, működő statikus weboldallal**, amelyben a tanult HTML-elemeket és attribútumokat megfelelően alkalmazza.
 
