@@ -8,7 +8,7 @@ A feladat célja, hogy gyakorlatot szerezzen a Bootstrap CSS-keretrendszer haszn
 
 **Fontos:** A feladat során elsősorban a Bootstrap beépített lehetőségeit használja! Egyedi CSS alkalmazása megengedett, de törekedjen arra, hogy a formázásokat Bootstrap-osztályok segítségével valósítsa meg. JavaScript programozásra nincs szükség.
 
-### 📌 1. Projekt létrehozása
+### 📌 Projekt létrehozása
 
 - Hozzon létre egy új projektmappát, majd nyissa meg a Visual Studio Code fejlesztőkörnyezetben.
 - Hozzon létre egy `index.html` nevű fájlt, amely a weboldal főoldala lesz.
@@ -17,7 +17,7 @@ A feladat célja, hogy gyakorlatot szerezzen a Bootstrap CSS-keretrendszer haszn
 - Gondoskodjon a reszponzív megjelenítéshez szükséges `viewport` metaelem beállításáról.
 - A projektben hozzon létre egy `assets` mappát a képek és egyéb erőforrások tárolására.
 
-### 📌 2. Főoldal elkészítése
+### 📌 Főoldal elkészítése
 
 Készítse el a weboldal főoldalát, amely bemutatja a választott témát, és navigációs lehetőséget biztosít a további aloldalakhoz.
 
@@ -31,7 +31,7 @@ A főoldal tartalmazza az alábbi elemeket:
 
 A weboldal tartalmának elrendezéséhez használja a Bootstrap `container`, `row` és `col` osztályait.
 
-### 📌 3. Navigáció és aloldalak létrehozása
+### 📌 Navigáció és aloldalak létrehozása
 
 Hozzon létre **legalább három további HTML-oldalt**, amelyek tartalma kapcsolódik a főoldalon bemutatott témához.
 
@@ -42,7 +42,7 @@ Hozzon létre **legalább három további HTML-oldalt**, amelyek tartalma kapcso
 - Az aktuális oldal menüpontját jelölje megfelelő Bootstrap-osztállyal (`active`).
 - Legalább egy aloldalon helyezzen el külső weboldalra mutató hivatkozást.
 
-### 📌 4. Bootstrap Grid és reszponzív elrendezés
+### 📌 Bootstrap Grid és reszponzív elrendezés
 
 Alakítson ki legalább egy olyan tartalmi részt, amelynek elrendezése a képernyő szélességétől függően változik.
 
@@ -56,7 +56,7 @@ Ehhez használja például a `col-12`, `col-md-6` és `col-lg-4` osztályokat.
 
 Próbálja ki a Bootstrap térközkezelő osztályait is (`m-*`, `p-*`, `g-*`, `gap-*`).
 
-### 📌 5. Bootstrap komponensek alkalmazása
+### 📌 Bootstrap komponensek alkalmazása
 
 A weboldalon használjon fel **legalább négy különböző Bootstrap-komponenst** az alábbiak közül:
 
@@ -71,7 +71,7 @@ A weboldalon használjon fel **legalább négy különböző Bootstrap-komponens
 
 A komponenseket a választott témához kapcsolódó, értelmes tartalommal töltse fel.
 
-### 📌 6. Képek és beágyazott tartalmak
+### 📌 Képek és beágyazott tartalmak
 
 - Helyezzen el legalább két képet az `assets` mappában, és jelenítse meg őket a weboldalon.
 - Használja az `img-fluid` osztályt a képek reszponzív megjelenítéséhez.
@@ -79,7 +79,7 @@ A komponenseket a választott témához kapcsolódó, értelmes tartalommal töl
 - Ágyazzon be egy YouTube-videót valamelyik aloldalba `iframe` segítségével.
 - A beágyazott videó reszponzív megjelenítéséhez használja a Bootstrap `ratio` segédosztályait.
 
-### 📌 7. Kapcsolatfelvételi űrlap
+### 📌 Kapcsolatfelvételi űrlap
 
 Hozzon létre egy `contact.html` nevű aloldalt, amelyen egy Bootstrap segítségével formázott kapcsolatfelvételi űrlap található.
 
@@ -105,7 +105,7 @@ Az űrlap kialakítása során:
 
 **Megjegyzés:** Az űrlap tényleges adatfeldolgozását nem szükséges megvalósítani.
 
-### 📌 8. Bootstrap segédosztályok használata
+### 📌 Bootstrap segédosztályok használata
 
 A weboldal különböző részein alkalmazzon Bootstrap utility classokat az alábbi célokra:
 
@@ -120,7 +120,7 @@ A weboldal különböző részein alkalmazzon Bootstrap utility classokat az al�
 
 Törekedjen arra, hogy a formázásokhoz ne hozzon létre felesleges saját CSS-szabályokat, amennyiben a kívánt eredmény Bootstrap-osztályokkal is megvalósítható.
 
-### 📌 9. További Bootstrap-lehetőségek kipróbálása
+### 📌 További Bootstrap-lehetőségek kipróbálása
 
 A kötelező feladatok teljesítése után próbáljon ki néhány további Bootstrap-funkciót:
 
@@ -133,7 +133,7 @@ A kötelező feladatok teljesítése után próbáljon ki néhány további Boot
 
 Ezek használata nem kötelező, de lehetőséget biztosít a Bootstrap további komponenseinek megismerésére.
 
-### 📌 10. Ellenőrzés és tesztelés
+### 📌 Ellenőrzés és tesztelés
 
 A feladat elkészítése után:
 

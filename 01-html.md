@@ -8,7 +8,7 @@ A feladat célja, hogy gyakorlatot szerezzen a HTML-dokumentumok létrehozásáb
 
 **Fontos:** A feladat során kizárólag HTML-ismereteket alkalmazzon! CSS, JavaScript vagy egyéb technológia használata nem szükséges.
 
-### 📌 1. Projekt létrehozása
+### 📌 Projekt létrehozása
 
 - Hozzon létre egy új mappát a projekt számára, majd nyissa meg a Visual Studio Code szerkesztőben.
 - Hozzon létre egy `index.html` nevű fájlt, amely a weboldal főoldala lesz.
@@ -16,7 +16,7 @@ A feladat célja, hogy gyakorlatot szerezzen a HTML-dokumentumok létrehozásáb
 - Állítsa be a dokumentum nyelvét, karakterkódolását és az oldal címét.
 - Használja a VS Code beépített Emmet funkcióit a HTML-kód gyorsabb elkészítéséhez.
 
-### 📌 2. Főoldal elkészítése
+### 📌 Főoldal elkészítése
 
 Készítse el a weboldal főoldalát, amely bemutatja a választott témát, és navigációs lehetőséget biztosít a további aloldalakhoz.
 
@@ -31,11 +31,11 @@ A főoldal tartalmazza az alábbi elemeket:
 
 Törekedjen a szemantikailag megfelelő HTML-elemek használatára (`header`, `nav`, `main`, `section`, `article`, `footer`).
 
-### 📌 3. Aloldalak létrehozása
+### 📌 Aloldalak létrehozása
 
 Hozzon létre **legalább három további HTML-oldalt**, amelyek tartalma kapcsolódik a főoldalon bemutatott témához.
 
-#### 3.1. Navigáció és hivatkozások
+#### Navigáció és hivatkozások
 
 - Kösse össze a létrehozott HTML-oldalakat az `a` elem segítségével.
 - Minden aloldalról biztosítsa a visszanavigálás lehetőségét a főoldalra.
@@ -43,7 +43,7 @@ Hozzon létre **legalább három további HTML-oldalt**, amelyek tartalma kapcso
 - Próbálja ki a hivatkozások `target` és `title` attribútumait.
 - Hozzon létre egy oldalon belüli hivatkozást, amely az adott dokumentum egy meghatározott szakaszára ugrik.
 
-#### 3.2. Képek megjelenítése
+#### Képek megjelenítése
 
 - Hozzon létre egy `assets` nevű mappát a projektben.
 - Töltsön le legalább két, a választott témához kapcsolódó képet, és helyezze el ebben a mappában.
@@ -51,14 +51,14 @@ Hozzon létre **legalább három további HTML-oldalt**, amelyek tartalma kapcso
 - Használja megfelelően a `src`, `alt`, `width` és `height` attribútumokat.
 - Próbálja ki a relatív elérési utak használatát.
 
-#### 3.3. Videó beágyazása
+#### Videó beágyazása
 
 - Keressen a választott témához kapcsolódó YouTube-videót.
 - Ágyazza be a videót valamelyik aloldalba az `iframe` HTML-elem segítségével.
 - Adjon meg megfelelő címet (`title` attribútum) a beágyazott tartalomnak.
 - Próbálja ki a beágyazás méretének módosítását a HTML-attribútumok segítségével.
 
-### 📌 4. Kapcsolatfelvételi űrlap
+### 📌 Kapcsolatfelvételi űrlap
 
 Készítsen egy `contact.html` nevű aloldalt, amely egy kapcsolatfelvételi űrlapot tartalmaz.
 
@@ -83,7 +83,7 @@ Az űrlap elkészítése során:
 
 **Megjegyzés:** Az űrlap tényleges adatfeldolgozását vagy elküldését nem szükséges megvalósítani. A feladat kizárólag a HTML-űrlap elkészítésére és működésének megismerésére irányul.
 
-### 📌 5. További HTML-elemek kipróbálása
+### 📌 További HTML-elemek kipróbálása
 
 A korábbi feladatok teljesítése után egészítse ki a weboldalt további HTML-elemekkel.
 
@@ -97,7 +97,7 @@ Néhány javaslat:
 - Dátumok és időpontok szemantikus megadása (`time`).
 - Letölthető fájlra mutató hivatkozás létrehozása a `download` attribútummal.
 
-### 📌 6. Ellenőrzés és tesztelés
+### 📌 Ellenőrzés és tesztelés
 
 A feladat elkészítése után ellenőrizze a weboldal működését.
 
@@ -108,7 +108,7 @@ A feladat elkészítése után ellenőrizze a weboldal működését.
 - Ellenőrizze, hogy a HTML-elemek megfelelően vannak-e egymásba ágyazva és lezárva.
 - Vizsgálja meg az elkészült dokumentumokat a [W3C HTML Validator](https://validator.w3.org/) segítségével, és javítsa a feltárt hibákat.
 
-### 📌 7. Szorgalmi feladatok
+### 📌 Szorgalmi feladatok
 
 Amennyiben a kötelező feladatokkal elkészült, az alábbi lehetőségeket is kipróbálhatja:
 

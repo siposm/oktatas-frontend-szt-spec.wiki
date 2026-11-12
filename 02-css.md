@@ -8,7 +8,7 @@ A feladat célja, hogy gyakorlatot szerezzen a CSS alapvető használatában, a 
 
 **Fontos:** A feladat során elegendő az órán tanult alapvető CSS-ismeretek alkalmazása. Összetett animációk, speciális elrendezések vagy külső CSS-keretrendszerek használata nem szükséges.
 
-### 📌 1. Közös CSS-stíluslap létrehozása
+### 📌 Közös CSS-stíluslap létrehozása
 
 - Hozzon létre egy `styles.css` nevű fájlt, és kapcsolja hozzá a korábban elkészített HTML-oldalakhoz.
 - Alakítsa ki a weboldal egységes megjelenését az alábbi tulajdonságok használatával:
@@ -21,7 +21,7 @@ A feladat célja, hogy gyakorlatot szerezzen a CSS alapvető használatában, a 
 - Formázza meg a címsorokat, bekezdéseket és hivatkozásokat.
 - Alkalmazzon legalább egy-egy **elemszelektort, osztályszelektort és azonosítószelektort**.
 
-### 📌 2. Aloldalak egyedi formázása
+### 📌 Aloldalak egyedi formázása
 
 - Hozzon létre az egyes aloldalakhoz külön CSS-fájlokat (például `contact.css`).
 - Az oldalspecifikus CSS-fájlok kizárólag az adott aloldalra vonatkozó, egyedi stílusokat tartalmazzák.
@@ -29,7 +29,7 @@ A feladat célja, hogy gyakorlatot szerezzen a CSS alapvető használatában, a 
 - Figyelje meg, hogyan működik a CSS-szabályok öröklődése és felülírása.
 - Próbálja ki a `class` és `id` attribútumok használatát a különböző HTML-elemek formázásához.
 
-### 📌 3. Navigáció és tartalmi elemek formázása
+### 📌 Navigáció és tartalmi elemek formázása
 
 - Alakítsa át a főoldal navigációs menüjének megjelenését:
   - Módosítsa a hivatkozások színét és hátterét.
@@ -39,7 +39,7 @@ A feladat célja, hogy gyakorlatot szerezzen a CSS alapvető használatában, a 
 - Állítson be megfelelő méreteket és térközöket a képekhez.
 - Alkalmazza a `width`, `max-width`, `margin` és `padding` tulajdonságokat a tartalmi elemek elrendezéséhez.
 
-### 📌 4. Kapcsolatfelvételi űrlap formázása
+### 📌 Kapcsolatfelvételi űrlap formázása
 
 A korábban elkészített `contact.html` oldalon található űrlapot egészítse ki CSS-formázásokkal.
 
@@ -50,7 +50,7 @@ A korábban elkészített `contact.html` oldalon található űrlapot egészíts
 - **Készítsen egyedi megjelenést az űrlap elküldésére szolgáló gombhoz**, beleértve a háttérszínt, szövegszínt, szegélyt és lekerekítést.
 - A gomb megjelenésének elkészítéséhez használhat online CSS-generátort is (például [CSS Button Generator](https://www.cssportal.com/css3-button-generator/)).
 
-### 📌 5. Reszponzív megjelenés – Media Query
+### 📌 Reszponzív megjelenés – Media Query
 
 Legalább egy oldalon (például `index.html`) valósítson meg egyszerű, képernyőmérettől függő megjelenést **CSS Media Query** segítségével.
 
@@ -69,7 +69,7 @@ A különböző méreteken legalább egy jól látható tulajdonság változzon 
 
 A megvalósítást ellenőrizze a böngésző fejlesztői eszközeinek segítségével, különböző képernyőméreteket szimulálva.
 
-### 📌 6. További CSS-lehetőségek kipróbálása
+### 📌 További CSS-lehetőségek kipróbálása
 
 Az alapfeladatok teljesítése után próbáljon ki néhány további CSS-tulajdonságot:
 
@@ -83,7 +83,7 @@ Az alapfeladatok teljesítése után próbáljon ki néhány további CSS-tulajd
 
 Ezek a lehetőségek nem kötelezőek, de segíthetnek a CSS további megismerésében.
 
-### 📌 7. Ellenőrzés és tesztelés
+### 📌 Ellenőrzés és tesztelés
 
 A feladat elkészítése után:
 

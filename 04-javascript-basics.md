@@ -17,7 +17,7 @@ A feladatok során különböző adattípusokkal és adatszerkezetekkel kell dol
 - A függvények eredményeit jelenítse meg a böngésző konzolján (`console.log`).
 - Ahol szükséges, hozzon létre saját osztályokat és objektumokat.
 
-### 📌 1. Projekt létrehozása
+### 📌 Projekt létrehozása
 
 Hozzon létre egy új projektet, amelyben az egyes feladatcsoportokat külön JavaScript-fájlokban valósítja meg.
 
@@ -45,7 +45,7 @@ Az egyes fájlokban külön függvények segítségével oldja meg a hozzájuk t
 
 **Megjegyzés:** A feladatok megoldásához nincs szükség HTML-felület kialakítására. Az eredményeket a böngésző fejlesztői eszközeinek konzolján jelenítse meg. A különböző fájlokban deklarált változók és függvények elnevezése során ügyeljen a névütközések elkerülésére.
 
-### 📌 2. Egyszerű feladatok számokkal (`numbers.js`)
+### 📌 Egyszerű feladatok számokkal (`numbers.js`)
 
 Hozzon létre egy 30 elemből álló tömböt, amelyet kézzel megadott, tetszőleges egész számokkal tölt fel.
 
@@ -61,7 +61,7 @@ Készítsen külön függvényeket az alábbi feladatok megoldására:
 
 **Követelmény:** A feladatokhoz használjon saját algoritmusokat. A rendezés során például alkalmazhatja a korábban tanult egyszerű rendezési algoritmusok valamelyikét.
 
-### 📌 3. Összetett feladatok szövegekkel (`strings.js`)
+### 📌 Összetett feladatok szövegekkel (`strings.js`)
 
 Az alábbi tömb filmek adatait tartalmazza szöveges formában.
 
@@ -93,7 +93,7 @@ Készítsen külön függvényeket az alábbi feladatok megoldására:
 
 **Követelmény:** A szövegek feldolgozásához használhatja a JavaScript beépített szövegkezelő metódusait (például `split`, `includes`, `substring`), de a keresési, kiválogatási és összesítési algoritmusokat saját maga valósítsa meg.
 
-### 📌 4. Összetett feladatok többdimenziós tömbökkel (`arrays.js`)
+### 📌 Összetett feladatok többdimenziós tömbökkel (`arrays.js`)
 
 Az alábbi tömb öt európai város havi átlaghőmérsékleti adatait tartalmazza.
 
@@ -147,7 +147,7 @@ Készítsen külön függvényeket az alábbi feladatok megoldására:
 
 **Követelmény:** A feladatokat egymásba ágyazott ciklusok és saját algoritmusok használatával oldja meg, ahol ez indokolt.
 
-### 📌 5. Összetett feladatok objektumokkal (`objects.js`)
+### 📌 Összetett feladatok objektumokkal (`objects.js`)
 
 Az alábbi tömb különböző autók adatait tartalmazza JavaScript-objektumok formájában.
 
@@ -198,7 +198,7 @@ Készítsen külön függvényeket az alábbi feladatok megoldására:
 
 **Követelmény:** A feladatok megoldása során megfelelően használja az objektumok tulajdonságait, a tömbbejárást, valamint az osztályok és konstruktorok JavaScript-szintaktikáját.
 
-### 📌 6. Függvények és kódminőség
+### 📌 Függvények és kódminőség
 
 A feladatok megoldása során ügyeljen az alábbi szempontokra:
 
@@ -210,7 +210,7 @@ A feladatok megoldása során ügyeljen az alábbi szempontokra:
 - Kezelje az egyszerűbb speciális eseteket is (például üres tömb, nem létező város vagy kategória).
 - A megoldásokhoz rövid megjegyzéseket is fűzhet, amelyek segítik az algoritmusok megértését.
 
-### 📌 7. Ellenőrzés és tesztelés
+### 📌 Ellenőrzés és tesztelés
 
 A feladatok elkészítése után:
 
@@ -222,7 +222,7 @@ A feladatok elkészítése után:
 - Ellenőrizze, hogy nem jelennek-e meg JavaScript-hibák a konzolon.
 - Használja a böngésző hibakereső eszközeit (`debugger`, töréspontok) az algoritmusok működésének megfigyelésére.
 
-### 📌 8. Szorgalmi feladatok
+### 📌 Szorgalmi feladatok
 
 A kötelező feladatok teljesítése után próbáljon ki néhány további lehetőséget:
 
